@@ -24,3 +24,36 @@ sup {
   line-height: 0;
   vertical-align: super;
 }
+
+/* Title: "A²-VLA: Ambiguity-Awareness for" / "Vision-Language-Action Policies".
+   The font shrinks with the column so those two lines hold wherever they are
+   readable; on phones the title wraps only between whole phrases, so no single
+   word ends up alone on a line. */
+.hero .column {
+  container-type: inline-size;
+}
+
+.title-group {
+  white-space: nowrap;
+}
+
+.hero h1.publication-title {
+  font-size: min(3rem, 100cqi / 16.3);
+}
+
+@container (max-width: 521px) {
+  .hero h1.publication-title {
+    font-size: min(2rem, 100cqi / 12.6);
+  }
+}
+
+/* keep "Anonymous Authors" at 2/3 of the title size as the title shrinks */
+.hero .publication-authors.is-size-3 {
+  font-size: min(2rem, 100cqi / 24.4) !important;
+}
+
+@container (max-width: 521px) {
+  .hero .publication-authors.is-size-3 {
+    font-size: min(1.33rem, 100cqi / 18.9) !important;
+  }
+}
